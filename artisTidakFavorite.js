@@ -1,4 +1,4 @@
-const artisFavorite1 = "Nissa Sabyan";
+const artisFavorite1 = "Ammar Zoni";
 const artisFavorite2 = "Azizah Salsha";
 const artisFavorite3 = "Jule";
 const artisFavorite4 = "Inara Rusli";
